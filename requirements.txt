@@ -1,0 +1,7 @@
+click
+requests
+numpy >= 2
+matplotlib
+pandas >= 2
+tqdm
+metar >= 1.5
